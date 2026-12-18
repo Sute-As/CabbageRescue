@@ -1,0 +1,6 @@
+{
+  "id": "repair",
+  "displayName": "Ремонтные материалы",
+  "kind": "Repair",
+  "amount": 1
+}
